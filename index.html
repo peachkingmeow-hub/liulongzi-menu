@@ -300,7 +300,18 @@ const STAPLE_PRICE = {
   '配-闽南咸饭': 8.00,  // 2026-09-20 收银系统已删除该选项，key 保留备用
   '不要主食': 0,
 };
+// ============ 商品级选项加价（2026-12-02 薛莲：原汤粉 红油汤¥8 / 清汤¥6）============
+// 收银系统里「红油汤（微辣）」加价为 0，页面侧补 ¥2；按商品名限定，
+// 避免连带影响「鲜切原味牛肉粉」（同样有红油汤/牛清汤选项，但统一 ¥25 不加价）
+const ITEM_OPT_PRICE = {
+  '原汤粉/面': { '红油汤（微辣）': 2.00 },
+};
 function getOptPrice(optName, catId) {
+  // 商品级选项加价优先（如原汤粉选红油汤 +¥2）
+  if (typeof specTarget !== 'undefined' && specTarget && ITEM_OPT_PRICE[specTarget.name]
+      && ITEM_OPT_PRICE[specTarget.name][optName] !== undefined) {
+    return ITEM_OPT_PRICE[specTarget.name][optName];
+  }
   // Check addon (粉面加码 / 加码小吃) prices first, then packing box prices
   if (ADDON_PRICE[optName]) return ADDON_PRICE[optName];
   // 主食加价（配-米饭/配-粉面 等）
@@ -476,10 +487,12 @@ function renderItem(item) {
     ? `<img class="prod-img" src="${item.img}" alt="${item.name}" loading="lazy" onerror="this.style.display='none'">`
     : `<div class="prod-img no-img">🍜</div>`;
   const tags = (item.tags||[]).map(t=>`<span class="prod-tag">${t}</span>`).join('');
-  const specLabel = item.specs ? `<div class="spec-badge">多规格</div>` : '';
+  const specLabel = item.specs
+    ? `<div class="spec-badge">多规格</div>`
+    : (item.minQty > 1 ? `<div class="spec-badge">${item.minQty}${item.unit||''}起售</div>` : '');
   const priceStr = item.specs
     ? `<span class="unit">¥</span>${item.price}<span class="unit"> 起</span>`
-    : `<span class="unit">¥</span>${item.price}`;
+    : `<span class="unit">¥</span>${item.price}${item.unit ? `<span class="unit">/${item.unit}</span>` : ''}`;
 
   let actionEl;
   if(cartQty===0) {
@@ -562,15 +575,23 @@ function incCart(itemId) {
 }
 
 function decCart(itemId) {
+  // 烧烤等起售商品：减到低于起售数就不允许半份，直接整条移除（避免出现「2串」而羊肉串3串起售）
+  const _it = findItem(itemId);
+  const minQ = (_it && _it.minQty) ? _it.minQty : 1;
+  const step = (_it && _it.step) ? _it.step : 1;
+  const decOne = (entry) => {
+    if(minQ > 1) entry.qty = (entry.qty - step) >= minQ ? (entry.qty - step) : 0;
+    else entry.qty--;
+    if(entry.qty <= 0) cart = cart.filter(c=>c._key!==entry._key);
+  };
   const items = cart.filter(c=>c.id===itemId);
   if(items.length===1) {
-    items[0].qty--;
-    if(items[0].qty<=0) cart = cart.filter(c=>c._key!==items[0]._key);
+    decOne(items[0]);
     updateCart(); refreshItem(itemId);
   } else {
     // remove last added
     const last = [...cart].reverse().find(c=>c.id===itemId);
-    if(last) { last.qty--; if(last.qty<=0) cart=cart.filter(c=>c._key!==last._key); }
+    if(last) decOne(last);
     updateCart(); refreshItem(itemId);
   }
 }
@@ -707,7 +728,7 @@ function openSpec(itemId) {
   specSelections = {};
   specOptsPrice = 0;
   specGroupsReq = {};
-  specQty = 1;
+  specQty = item.minQty || 1;   // 烧烤等按串起点卖的商品，数量从起售数开始
   specSpecIdx = (item.specs && item.specs.length) ? 0 : -1;
 
   document.getElementById('sName').textContent = item.name;
@@ -716,7 +737,7 @@ function openSpec(itemId) {
   else{imgEl.style.display='none';}
 
   renderSpecBody();
-  document.getElementById('sQtyNum').textContent = specQty;
+  updateSpecQtyUI();
 
   if(cartDetailOpen) {
     cartDetailOpen = false;
@@ -778,11 +799,28 @@ function updateSpecPrice() {
   document.getElementById('sPrice').textContent = '¥'+price;
 }
 
+// ============ 起售数量（2026-12-02 烧烤起点串数，如羊肉串 3 串起售）============
+function specMinQty(){ return (specTarget && specTarget.minQty) ? specTarget.minQty : 1; }
+function specStep(){ return (specTarget && specTarget.step) ? specTarget.step : 1; }
+function updateSpecQtyUI(){
+  document.getElementById('sQtyNum').textContent = specQty;
+  const min = specMinQty();
+  const mBtn = document.getElementById('sQtyM');
+  if(mBtn){
+    const atMin = specQty <= min;
+    mBtn.style.opacity = atMin ? '0.35' : '1';
+    mBtn.style.pointerEvents = atMin ? 'none' : 'auto';
+  }
+  const lbl = document.querySelector('.spec-qty-label');
+  if(lbl) lbl.textContent = min > 1 ? `数量（${min}${(specTarget.unit||'')}起售）` : '数量';
+}
+
 document.getElementById('sQtyM').onclick = ()=>{
-  if(specQty>1){specQty--;document.getElementById('sQtyNum').textContent=specQty;}
+  const min = specMinQty();
+  if(specQty > min){ specQty = Math.max(min, specQty - specStep()); updateSpecQtyUI(); }
 };
 document.getElementById('sQtyP').onclick = ()=>{
-  specQty++;document.getElementById('sQtyNum').textContent=specQty;
+  specQty += specStep(); updateSpecQtyUI();
 };
 
 document.getElementById('sConfirm').onclick = ()=>{
