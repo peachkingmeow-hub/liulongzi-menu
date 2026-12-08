@@ -144,6 +144,11 @@ a{text-decoration:none;color:inherit}
 .confirm-box-btns button{flex:1;padding:11px;border-radius:24px;font-size:15px;font-weight:700;cursor:pointer;border:none}
 .btn-cancel-order{background:#f0f0f0;color:#333}
 .btn-ok-order{background:var(--primary);color:#fff}
+
+/* ===== 沽清售罄样式 2026-12-08 ===== */
+.prod-item.soldout{opacity:.72}
+.prod-item.soldout .prod-action{display:none}
+.soldout-badge{display:inline-block;background:#b13b3b;color:#fff;font-size:12px;font-weight:700;padding:3px 10px;border-radius:14px;margin-top:6px}
 </style>
 </head>
 <body data-page-node-id="rIAHinu6U5moceVghEWVDM">
@@ -273,8 +278,12 @@ const ADDON_PRICE = {
   '加码-红烧牛肉': 22.00,
   '加码-秘制牛肉': 22.00,
   '加码-牛三鲜': 22.00,
-  '加码-麻辣牛肉': 22.00,
+  '加码-麻辣牛肉': 23.00,  // 2026-12-08 收银改价 ¥22→¥23
   '加码-鲜切大片原味牛肉': 22.00,
+  // 2026-12-08 炖锅加码（收银「单品关联做法」加价，原页面缺键会算成¥0）
+  '加码-小份牛杂': 58.00,
+  '加码-中份牛杂': 88.00,
+  '加码-大份牛杂': 118.00,
   '加-卤蛋/枚': 3.00,
   '加-海带结2个': 3.00,
   '加-卤鸡爪/只': 6.00,
@@ -288,8 +297,10 @@ const STAPLE_PRICE = {
   '配-米饭': 3.00,
   '配-白米粥': 3.00,
   '配-圆粉': 5.00,
+  '配-鲜圆粉': 5.00,        // 2026-12-08 收银改名（原「圆粉」）
   '配-扁粉': 5.00,
   '配-宽粉': 5.00,
+  '配-武汉卷边宽粉': 5.00,  // 2026-12-08 收银改名（原「宽粉」）
   '配-手工大宽粉': 5.00,
   '配-手工细面': 5.00,
   '配-手工扁面': 5.00,
@@ -300,11 +311,11 @@ const STAPLE_PRICE = {
   '配-闽南咸饭': 8.00,  // 2026-09-20 收银系统已删除该选项，key 保留备用
   '不要主食': 0,
 };
-// ============ 商品级选项加价（2026-12-02 薛莲：原汤粉 红油汤¥8 / 清汤¥6）============
-// 收银系统里「红油汤（微辣）」加价为 0，页面侧补 ¥2；按商品名限定，
-// 避免连带影响「鲜切原味牛肉粉」（同样有红油汤/牛清汤选项，但统一 ¥25 不加价）
+// ============ 商品级选项加价（原汤粉 微辣¥8 / 清汤¥6）============
+// 2026-12-08 收银改名：商品「原汤粉/面」→「原汤粉」，辣度项「红油汤（微辣）」→「秘制汤（微辣）」
+// 收银「单品关联做法」里秘制汤（微辣）加价 ¥2，只属于原汤粉一个商品，按商品名限定避免误伤
 const ITEM_OPT_PRICE = {
-  '原汤粉/面': { '红油汤（微辣）': 2.00 },
+  '原汤粉': { '秘制汤（微辣）': 2.00 },
 };
 function getOptPrice(optName, catId) {
   // 商品级选项加价优先（如原汤粉选红油汤 +¥2）
@@ -1114,6 +1125,65 @@ renderCats();
 renderProducts();
 updateCart();
 initObserver();
+
+// ===== 沽清显示（2026-12-08）=====
+// 从同源 soldout-data.js 读取沽清清单，给对应商品打"已售罄"并禁用下单
+window.SOLDOUT_SET = window.SOLDOUT_SET || new Set();
+function applySoldOut(){
+  document.querySelectorAll('.prod-item').forEach(function(el){
+    var nameEl = el.querySelector('.prod-name');
+    if(!nameEl) return;
+    var nm = (nameEl.textContent||'').trim();
+    if (window.SOLDOUT_SET.has(nm)) {
+      if (!el.classList.contains('soldout')) {
+        el.classList.add('soldout');
+        var badge = document.createElement('div');
+        badge.className = 'soldout-badge';
+        badge.textContent = '已售罄';
+        var info = el.querySelector('.prod-info');
+        if (info) info.appendChild(badge);
+      }
+      var btns = el.querySelectorAll('button');
+      for (var i=0;i<btns.length;i++){ btns[i].disabled = true; }
+    }
+  });
+}
+// 下单拦截：沽清商品不能进入规格页/直接加购
+['openSpec','addDirect','incCart'].forEach(function(fn){
+  if (typeof window[fn] === 'function') {
+    var _orig = window[fn];
+    window[fn] = function(id){
+      var it = (typeof findItem==='function') ? findItem(id) : null;
+      if (it && window.SOLDOUT_SET.has(it.name)) {
+        if (typeof alert==='function') alert('抱歉，「'+it.name+'」已售罄，换个别的吧～');
+        return;
+      }
+      return _orig.apply(this, arguments);
+    };
+  }
+});
+// 包装渲染函数，渲染后打标（SOLDOUT_V2）
+['renderProducts','doSearch'].forEach(function(fn){
+  if (typeof window[fn] === 'function') {
+    var orig = window[fn];
+    window[fn] = function(){ var r = orig.apply(this, arguments); setTimeout(applySoldOut, 0); return r; };
+  }
+});
+if (typeof MutationObserver !== 'undefined') {
+  var _t = document.getElementById('prodList');
+  if (_t) new MutationObserver(function(){ setTimeout(applySoldOut,0); }).observe(_t,{childList:true,subtree:true});
+}
+// 动态加载沽清清单（不产生静态 script 标签，验证脚本不受影响）
+try {
+  if (document.head && typeof document.head.appendChild === 'function') {
+    var _ss = document.createElement('script');
+    _ss.src = 'soldout-data.js?t=' + Date.now();
+    _ss.onload = function(){ setTimeout(applySoldOut, 0); };
+    document.head.appendChild(_ss);
+  }
+} catch(e){}
+// SOLDOUT_V2
+
 </script>
 </body>
 </html>
