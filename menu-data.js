@@ -58,8 +58,8 @@ const MENU = [
       {
         "id": "p101",
         "name": "招牌秘制牛肉粉",
-        "price": 25.0,
-        "desc": "汤醇肉香、温和适口，老少皆宜。",
+        "price": 19.0,
+        "desc": "汤醇肉香、温和适口，老少皆宜",
         "tags": [
           "招牌必点"
         ],
@@ -69,9 +69,8 @@ const MENU = [
             "g": "粉面主食",
             "req": true,
             "opts": [
-              "鲜圆粉",
-              "武汉卷边宽粉",
               "湖南宽粉",
+              "鲜圆粉",
               "手工细面",
               "手工扁面",
               "碱面",
@@ -85,196 +84,6 @@ const MENU = [
               "堂食",
               "【打包】品牌餐盒",
               "【打包】干湿分离打包盒",
-              "其他需求请备注"
-            ]
-          },
-          {
-            "g": "加码小吃",
-            "req": false,
-            "opts": [
-              "加-卤蛋/枚",
-              "加-海带结2个",
-              "加-卤鸡爪/只"
-            ]
-          },
-          {
-            "g": "粉面加码",
-            "req": false,
-            "opts": [
-              "加码-秘制牛肉"
-            ]
-          }
-        ]
-      },
-      {
-        "id": "p102",
-        "name": "香辣牛蹄筋粉",
-        "price": 28.0,
-        "desc": "蹄筋醇厚饱满、香辣浓郁，风味十足。",
-        "tags": [],
-        "img": "https://s.koubei.com/kyHtdQfcz5twatwxbk3GHia5AeNRwE4y.jpg",
-        "opts": [
-          {
-            "g": "粉面主食",
-            "req": true,
-            "opts": [
-              "鲜圆粉",
-              "武汉卷边宽粉",
-              "湖南宽粉",
-              "手工细面",
-              "手工扁面",
-              "碱面",
-              "豆丝"
-            ]
-          },
-          {
-            "g": "温馨提示",
-            "req": true,
-            "opts": [
-              "堂食",
-              "【打包】品牌餐盒",
-              "【打包】干湿分离打包盒",
-              "其他需求请备注"
-            ]
-          },
-          {
-            "g": "加码小吃",
-            "req": false,
-            "opts": [
-              "加-卤蛋/枚",
-              "加-海带结2个",
-              "加-卤鸡爪/只"
-            ]
-          },
-          {
-            "g": "粉面加码",
-            "req": false,
-            "opts": [
-              "加码-牛蹄筋"
-            ]
-          }
-        ]
-      },
-      {
-        "id": "p103",
-        "name": "津市麻辣牛肉粉",
-        "price": 28.0,
-        "desc": "牛肉干香麻辣，津市本源特色风味，地道够味。",
-        "tags": [
-          "麻辣"
-        ],
-        "img": "https://s.koubei.com/W42HtDx4ADJnpFQwnMQsYHYJT7nxhC2Q.jpg",
-        "opts": [
-          {
-            "g": "粉面主食",
-            "req": true,
-            "opts": [
-              "鲜圆粉",
-              "武汉卷边宽粉",
-              "湖南宽粉",
-              "手工细面",
-              "手工扁面",
-              "碱面",
-              "豆丝"
-            ]
-          },
-          {
-            "g": "温馨提示",
-            "req": true,
-            "opts": [
-              "堂食",
-              "【打包】品牌餐盒",
-              "【打包】干湿分离打包盒",
-              "其他需求请备注"
-            ]
-          },
-          {
-            "g": "加码小吃",
-            "req": false,
-            "opts": [
-              "加-卤蛋/枚",
-              "加-海带结2个",
-              "加-卤鸡爪/只"
-            ]
-          },
-          {
-            "g": "粉面加码",
-            "req": false,
-            "opts": [
-              "加码-麻辣牛肉"
-            ]
-          }
-        ]
-      },
-      {
-        "id": "p104",
-        "name": "炸酱粉面",
-        "price": 12.0,
-        "desc": "爽滑米粉裹满醇香肉酱，咸香浓郁、越拌越香。",
-        "tags": [
-          "做法原因不可续"
-        ],
-        "img": "https://s.koubei.com/GHnp3jEYNJHXi8eZKTP4ED78KrNGEspd.jpg",
-        "opts": [
-          {
-            "g": "粉面主食",
-            "req": true,
-            "opts": [
-              "圆粉",
-              "宽粉",
-              "手工细面",
-              "手工扁面",
-              "碱面",
-              "豆丝",
-              "湖南宽粉"
-            ]
-          },
-          {
-            "g": "温馨提示",
-            "req": true,
-            "opts": [
-              "堂食",
-              "【打包】品牌餐盒",
-              "其他需求请备注"
-            ]
-          },
-          {
-            "g": "加码小吃",
-            "req": false,
-            "opts": [
-              "加-卤蛋/枚",
-              "加-海带结2个",
-              "加-卤鸡爪/只"
-            ]
-          }
-        ]
-      },
-      {
-        "id": "p105",
-        "name": "热干系列",
-        "price": 6.0,
-        "desc": "默认微辣",
-        "tags": [
-          "做法原因不可续面"
-        ],
-        "img": "https://s.koubei.com/sXc7jKC4jk6emxs2SJyWRZCdWWmrx7mr.jpg",
-        "opts": [
-          {
-            "g": "粉面主食",
-            "req": true,
-            "opts": [
-              "热干面",
-              "热干-武汉卷边宽粉",
-              "热干-鲜圆粉",
-              "湖南宽粉"
-            ]
-          },
-          {
-            "g": "温馨提示",
-            "req": false,
-            "opts": [
-              "堂食",
-              "【打包】品牌餐盒",
               "其他需求请备注"
             ]
           },
@@ -290,6 +99,141 @@ const MENU = [
         ],
         "specs": [
           {
+            "name": "标准",
+            "price": 25.0
+          },
+          {
+            "name": "小份",
+            "price": 19.0
+          }
+        ]
+      },
+      {
+        "id": "p102",
+        "name": "香辣牛蹄筋粉",
+        "price": 19.0,
+        "desc": "蹄筋醇厚饱满、香辣浓郁，风味十足",
+        "tags": [],
+        "img": "https://s.koubei.com/kyHtdQfcz5twatwxbk3GHia5AeNRwE4y.jpg",
+        "opts": [
+          {
+            "g": "粉面主食",
+            "req": true,
+            "opts": [
+              "湖南宽粉",
+              "鲜圆粉",
+              "手工细面",
+              "手工扁面",
+              "碱面",
+              "豆丝"
+            ]
+          },
+          {
+            "g": "温馨提示",
+            "req": true,
+            "opts": [
+              "堂食",
+              "【打包】品牌餐盒",
+              "【打包】干湿分离打包盒",
+              "其他需求请备注"
+            ]
+          },
+          {
+            "g": "加码小吃",
+            "req": false,
+            "opts": [
+              "加-卤蛋/枚",
+              "加-海带结2个",
+              "加-卤鸡爪/只"
+            ]
+          }
+        ],
+        "specs": [
+          {
+            "name": "标准",
+            "price": 25.0
+          },
+          {
+            "name": "小份",
+            "price": 19.0
+          }
+        ]
+      },
+      {
+        "id": "p103",
+        "name": "津市麻辣牛肉粉",
+        "price": 28.0,
+        "desc": "牛肉干香麻辣，津市本源特色风味，地道够味",
+        "tags": [
+          "麻辣"
+        ],
+        "img": "https://s.koubei.com/W42HtDx4ADJnpFQwnMQsYHYJT7nxhC2Q.jpg",
+        "opts": [
+          {
+            "g": "粉面主食",
+            "req": true,
+            "opts": [
+              "湖南宽粉",
+              "鲜圆粉",
+              "手工细面",
+              "手工扁面",
+              "碱面",
+              "豆丝"
+            ]
+          },
+          {
+            "g": "温馨提示",
+            "req": true,
+            "opts": [
+              "堂食",
+              "【打包】品牌餐盒",
+              "【打包】干湿分离打包盒",
+              "其他需求请备注"
+            ]
+          },
+          {
+            "g": "加码小吃",
+            "req": false,
+            "opts": [
+              "加-卤蛋/枚",
+              "加-海带结2个",
+              "加-卤鸡爪/只"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p104",
+        "name": "热干面",
+        "price": 6.0,
+        "desc": "默认微辣",
+        "tags": [
+          "做法原因不可续面"
+        ],
+        "img": "https://s.koubei.com/sXc7jKC4jk6emxs2SJyWRZCdWWmrx7mr.jpg",
+        "opts": [
+          {
+            "g": "粉面主食",
+            "req": true,
+            "opts": [
+              "热干面",
+              "手工细面",
+              "手工扁面",
+              "湖南宽粉",
+              "鲜圆粉"
+            ]
+          },
+          {
+            "g": "温馨提示",
+            "req": false,
+            "opts": [
+              "堂食",
+              "【打包】品牌餐盒"
+            ]
+          }
+        ],
+        "specs": [
+          {
             "name": "原味热干面",
             "price": 6.0
           },
@@ -300,8 +244,8 @@ const MENU = [
         ]
       },
       {
-        "id": "p106",
-        "name": "原汤粉",
+        "id": "p105",
+        "name": "素粉面",
         "price": 6.0,
         "desc": "原汤清鲜，粉面爽滑",
         "tags": [],
@@ -319,12 +263,11 @@ const MENU = [
             "g": "粉面主食",
             "req": true,
             "opts": [
-              "鲜圆粉",
-              "武汉卷边宽粉",
               "湖南宽粉",
+              "鲜圆粉",
+              "碱面",
               "手工细面",
               "手工扁面",
-              "碱面",
               "豆丝"
             ]
           },
@@ -337,15 +280,46 @@ const MENU = [
               "【打包】干湿分离打包盒",
               "其他需求请备注"
             ]
+          }
+        ]
+      },
+      {
+        "id": "p106",
+        "name": "加码",
+        "price": 6.0,
+        "desc": "",
+        "tags": [],
+        "img": "https://s.koubei.com/cXXahFKf2pX4BistmtQBHjwewTDMDyCn.jpg",
+        "opts": [
+          {
+            "g": "温馨提示",
+            "req": true,
+            "opts": [
+              "堂食",
+              "【打包】品牌餐盒（小）"
+            ]
+          }
+        ],
+        "specs": [
+          {
+            "name": "秘制牛肉-加码",
+            "price": 18.0
           },
           {
-            "g": "加码小吃",
-            "req": false,
-            "opts": [
-              "加-卤蛋/枚",
-              "加-海带结2个",
-              "加-卤鸡爪/只"
-            ]
+            "name": "香辣牛蹄筋-加码",
+            "price": 18.0
+          },
+          {
+            "name": "麻辣牛肉-加码",
+            "price": 22.0
+          },
+          {
+            "name": "肉丝-加码",
+            "price": 9.0
+          },
+          {
+            "name": "杂酱-加码",
+            "price": 6.0
           }
         ]
       }
@@ -357,33 +331,31 @@ const MENU = [
     "items": [
       {
         "id": "p201",
-        "name": "牛肉汤卤蛋/枚",
+        "name": "热卤小吃",
         "price": 3.0,
-        "desc": "牛肉原汤慢卤，咸香入味",
+        "desc": "文火慢卤小吃，咸香入味",
         "tags": [],
-        "img": "https://s.koubei.com/3ZpD3SeQWMJT3CCZHKChnhWeJ7pSMAyi.jpg"
+        "img": "https://s.koubei.com/3ZpD3SeQWMJT3CCZHKChnhWeJ7pSMAyi.jpg",
+        "specs": [
+          {
+            "name": "卤蛋/枚",
+            "price": 3.0
+          },
+          {
+            "name": "卤海带结2个",
+            "price": 3.0
+          },
+          {
+            "name": "卤鸡爪/只",
+            "price": 6.0
+          }
+        ]
       },
       {
         "id": "p202",
-        "name": "卤鸡爪/只",
-        "price": 6.0,
-        "desc": "软糯脱骨，卤香甜辣浓郁",
-        "tags": [],
-        "img": "https://s.koubei.com/2hzr3b78rWhph5YQj4rNzs2GJHW3mHwd.png"
-      },
-      {
-        "id": "p203",
-        "name": "卤海带结2个",
-        "price": 3.0,
-        "desc": "卤香甜辣入味，爽脆有嚼劲",
-        "tags": [],
-        "img": "https://s.koubei.com/dJJpjnFPFmsR7BPkn4FbNM2hbfaaDScs.jpg"
-      },
-      {
-        "id": "p204",
         "name": "湖南津市特色麻辣牛肉",
         "price": 39.0,
-        "desc": "湖南特色风味，干香麻辣，嚼劲十足！",
+        "desc": "湖南特色风味，干香麻辣，嚼劲十足",
         "tags": [],
         "img": "https://s.koubei.com/RNXP5WMN4ZKDdpt3pntEcnfyNHPSKDiT.png",
         "opts": [
@@ -414,97 +386,9 @@ const MENU = [
     "items": [
       {
         "id": "p301",
-        "name": "鲜鱼汤-现炒财鱼粉",
-        "price": 32.0,
-        "desc": "阳雀湖辣椒爆香提鲜，财鱼与鲜鱼汤一同炒出浓郁汤香，浇在爽滑米粉上，鲜辣交融、一口入魂。",
-        "tags": [
-          "阳雀湖辣椒"
-        ],
-        "img": "https://s.koubei.com/bAn6pH2rTn8H5ptAn5ZKDCECjGMasYFG.png",
-        "opts": [
-          {
-            "g": "粉面主食",
-            "req": true,
-            "opts": [
-              "鲜圆粉",
-              "武汉卷边宽粉",
-              "湖南宽粉",
-              "手工细面",
-              "手工扁面",
-              "碱面",
-              "豆丝"
-            ]
-          },
-          {
-            "g": "辣度",
-            "req": true,
-            "opts": [
-              "正常做法",
-              "不要辣",
-              "其他需求请备注"
-            ]
-          },
-          {
-            "g": "温馨提示",
-            "req": true,
-            "opts": [
-              "堂食",
-              "【打包】品牌餐盒",
-              "【打包】干湿分离打包盒",
-              "其他需求请备注"
-            ]
-          }
-        ]
-      },
-      {
-        "id": "p302",
-        "name": "鲜鱼汤-现炒鳝鱼粉",
-        "price": 48.0,
-        "desc": "阳雀湖辣椒爆香提鲜，鳝鱼与鲜鱼汤一同炒出浓郁汤香，浇在爽滑米粉上，鲜辣交融、一口入魂。",
-        "tags": [
-          "阳雀湖辣椒"
-        ],
-        "img": "https://s.koubei.com/JAeRkMnNxBpZAn6Rzz54BezNZWG7aZb4.png",
-        "opts": [
-          {
-            "g": "粉面主食",
-            "req": true,
-            "opts": [
-              "鲜圆粉",
-              "武汉卷边宽粉",
-              "湖南宽粉",
-              "手工细面",
-              "手工扁面",
-              "碱面",
-              "豆丝"
-            ]
-          },
-          {
-            "g": "辣度",
-            "req": true,
-            "opts": [
-              "正常做法",
-              "不要辣",
-              "其他需求请备注"
-            ]
-          },
-          {
-            "g": "温馨提示",
-            "req": true,
-            "opts": [
-              "堂食",
-              "【打包】品牌餐盒",
-              "【打包】干湿分离打包盒",
-              "其他需求请备注"
-            ]
-          }
-        ]
-      },
-      {
-        "id": "p303",
-        "name": "鲜鱼汤-现炒瘦肉粉",
+        "name": "鲜鱼汤-现炒码子粉",
         "price": 22.0,
-        "desc": "阳雀湖辣椒爆香提鲜，瘦肉与鲜鱼汤一同炒出浓郁汤香，浇在爽滑米粉上，鲜辣交融、一口入魂。",
+        "desc": "阳雀湖辣椒爆香提鲜，鲜熬鱼汤配上爽滑米粉，鲜辣交融、一口入魂",
         "tags": [
           "阳雀湖辣椒"
         ],
@@ -514,9 +398,8 @@ const MENU = [
             "g": "粉面主食",
             "req": true,
             "opts": [
-              "鲜圆粉",
-              "武汉卷边宽粉",
               "湖南宽粉",
+              "鲜圆粉",
               "手工细面",
               "手工扁面",
               "碱面",
@@ -542,49 +425,19 @@ const MENU = [
               "其他需求请备注"
             ]
           }
-        ]
-      },
-      {
-        "id": "p304",
-        "name": "鲜鱼汤-现炒鲜牛肉粉",
-        "price": 36.0,
-        "desc": "阳雀湖辣椒爆香提鲜，鲜牛肉与鲜鱼汤一同炒出浓郁汤香，浇在爽滑米粉上，鲜辣交融、一口入魂。",
-        "tags": [
-          "阳雀湖辣椒"
         ],
-        "img": "https://s.koubei.com/J64WZN5BdYdibjcPnAMPaa8Y84kYABB6.jpg",
-        "opts": [
+        "specs": [
           {
-            "g": "粉面主食",
-            "req": true,
-            "opts": [
-              "鲜圆粉",
-              "武汉卷边宽粉",
-              "湖南宽粉",
-              "手工细面",
-              "手工扁面",
-              "碱面",
-              "豆丝"
-            ]
+            "name": "财鱼",
+            "price": 32.0
           },
           {
-            "g": "辣度",
-            "req": true,
-            "opts": [
-              "正常做法",
-              "不要辣",
-              "其他需求请备注"
-            ]
+            "name": "瘦肉",
+            "price": 22.0
           },
           {
-            "g": "温馨提示",
-            "req": true,
-            "opts": [
-              "堂食",
-              "【打包】品牌餐盒",
-              "【打包】干湿分离打包盒",
-              "其他需求请备注"
-            ]
+            "name": "牛肉",
+            "price": 36.0
           }
         ]
       }
@@ -598,7 +451,7 @@ const MENU = [
         "id": "p401",
         "name": "汉川掺汤",
         "price": 18.0,
-        "desc": "汉川掺汤精选鲜嫩瘦肉，以滚烫高汤快速汆熟，佐以足量黑胡椒，肉香醇厚，暖胃饱腹。",
+        "desc": "汉川掺汤精选鲜嫩瘦肉，以滚烫高汤快速汆熟，佐以足量黑胡椒，肉香醇厚，暖胃饱腹",
         "tags": [
           "做法原因不可续",
           "黑胡椒"
@@ -609,9 +462,9 @@ const MENU = [
             "g": "粉面主食",
             "req": true,
             "opts": [
+              "豆丝",
               "苕粉",
-              "武汉卷边宽粉",
-              "豆丝"
+              "湖南宽粉"
             ]
           },
           {
@@ -642,14 +495,6 @@ const MENU = [
             "price": 28.0
           },
           {
-            "name": "鳝鱼",
-            "price": 48.0
-          },
-          {
-            "name": "鳝鱼财鱼",
-            "price": 48.0
-          },
-          {
             "name": "牛肉",
             "price": 36.0
           }
@@ -659,197 +504,73 @@ const MENU = [
   },
   {
     "id": "cat5",
-    "name": "新品专区",
+    "name": "手工饮品",
     "items": [
       {
         "id": "p501",
-        "name": "爆炒阳雀湖甘蓝（农博会金奖）",
-        "price": 12.0,
-        "desc": "农博会金奖阳雀湖甘蓝，脆嫩清甜",
+        "name": "手工饮品",
+        "price": 5.0,
+        "desc": "清凉解暑，甜度适中",
         "tags": [],
-        "img": "https://s.koubei.com/dPhNdiFSNFX7KkCikYYsW8SNaKC3JB2A.png",
-        "opts": [
-          {
-            "g": "温馨提示",
-            "req": true,
-            "opts": [
-              "堂食",
-              "【打包】品牌餐盒",
-              "其他需求请备注"
-            ]
-          }
-        ],
+        "img": "https://s.koubei.com/QwfZxfczMJZPynDGTcGDAHtmHikYRMWK.png",
         "specs": [
           {
-            "name": "盖码份量",
-            "price": 12.0
+            "name": "绿豆汤",
+            "price": 5.0
           },
           {
-            "name": "炒菜份量",
-            "price": 18.0
+            "name": "桂花蜜豆花",
+            "price": 6.0
+          },
+          {
+            "name": "木薯糖水",
+            "price": 6.0
+          },
+          {
+            "name": "桂花米酒汤圆",
+            "price": 6.0
+          },
+          {
+            "name": "姜丝红枣汤圆",
+            "price": 6.0
           }
         ]
       },
       {
         "id": "p502",
-        "name": "泥蒿炒腊肠",
-        "price": 28.0,
-        "desc": "泥蒿清甜，腊肠咸香，咸鲜适口",
+        "name": "桂圆莲子百合汤",
+        "price": 12.0,
+        "desc": "桂圆清甜、莲子粉糯、百合软润，慢炖成清亮甜汤，温润顺口",
         "tags": [],
-        "img": "https://s.koubei.com/iJGTmRazXpSCMTpYsHRCs8rYBNet2zr8.jpg",
-        "opts": [
-          {
-            "g": "现炒码子主食",
-            "req": true,
-            "opts": [
-              "不要主食",
-              "配-米饭",
-              "配-鲜圆粉",
-              "配-武汉卷边宽粉",
-              "配-湖南宽粉",
-              "配-手工细面",
-              "配-手工扁面",
-              "配-碱面",
-              "配-豆丝",
-              "配-白米粥"
-            ]
-          },
-          {
-            "g": "温馨提示",
-            "req": true,
-            "opts": [
-              "堂食",
-              "【打包】品牌餐盒",
-              "【打包】码子粉干湿分离打包盒",
-              "其他需求请备注"
-            ]
-          }
-        ],
-        "specs": [
-          {
-            "name": "盖码份量",
-            "price": 28.0
-          },
-          {
-            "name": "炒菜份量",
-            "price": 38.0
-          }
-        ]
-      },
-      {
-        "id": "p503",
-        "name": "腊肉炒菜苔",
-        "price": 26.0,
-        "desc": "非遗六安腊货技艺风干腊肉，古法手腌、自然风干，搭配脆嫩菜苔，咸香下饭。",
-        "tags": [
-          "非遗六安腊肉"
-        ],
-        "img": "https://s.koubei.com/MxjiNNYjsCkE8GJPPwxjRNeCS6MABGRh.jpg",
-        "opts": [
-          {
-            "g": "现炒码子主食",
-            "req": true,
-            "opts": [
-              "不要主食",
-              "配-米饭",
-              "配-鲜圆粉",
-              "配-武汉卷边宽粉",
-              "配-湖南宽粉",
-              "配-手工细面",
-              "配-手工扁面",
-              "配-碱面",
-              "配-豆丝",
-              "配-白米粥"
-            ]
-          },
-          {
-            "g": "温馨提示",
-            "req": true,
-            "opts": [
-              "堂食",
-              "【打包】品牌餐盒",
-              "【打包】码子粉干湿分离打包盒",
-              "其他需求请备注"
-            ]
-          }
-        ],
-        "specs": [
-          {
-            "name": "盖码份量",
-            "price": 26.0
-          },
-          {
-            "name": "炒菜份量",
-            "price": 36.0
-          }
-        ]
-      },
-      {
-        "id": "p504",
-        "name": "儿菜炒腊肉",
-        "price": 26.0,
-        "desc": "儿菜清甜脆嫩，腊肉咸香醇厚，两者交融，鲜香开胃。",
-        "tags": [],
-        "img": "",
-        "opts": [
-          {
-            "g": "现炒码子主食",
-            "req": true,
-            "opts": [
-              "不要主食",
-              "配-米饭",
-              "配-鲜圆粉",
-              "配-武汉卷边宽粉",
-              "配-湖南宽粉",
-              "配-手工细面",
-              "配-手工扁面",
-              "配-碱面",
-              "配-豆丝",
-              "配-白米粥"
-            ]
-          },
-          {
-            "g": "温馨提示",
-            "req": true,
-            "opts": [
-              "堂食",
-              "【打包】品牌餐盒",
-              "【打包】码子粉干湿分离打包盒",
-              "其他需求请备注"
-            ]
-          }
-        ],
-        "specs": [
-          {
-            "name": "盖码份量",
-            "price": 26.0
-          },
-          {
-            "name": "炒菜份量",
-            "price": 36.0
-          }
-        ]
+        "img": "https://s.koubei.com/yY384acAhzARCateNTncPK473AYhR8Dx.jpg"
       }
     ]
   },
   {
     "id": "cat6",
-    "name": "现炒盖码饭",
+    "name": "现炒码子 （配粉、面、饭）",
     "items": [
       {
         "id": "p601",
-        "name": "猪肉类-盖码饭",
+        "name": "现炒码子-猪肉类",
         "price": 19.0,
         "desc": "",
         "tags": [],
-        "img": "https://s.koubei.com/ecaGyierWw3SX5YxQedHsZzsteBaTQfD.jpg",
+        "img": "https://s.koubei.com/rCt2GrdFCfTswXdRYxfJ7Rs7Ka6XAiS5.jpg",
         "opts": [
           {
             "g": "现炒码子主食",
             "req": true,
             "opts": [
               "不要主食",
-              "配-米饭"
+              "配-米饭",
+              "配-湖南宽粉",
+              "配-鲜圆粉",
+              "配-碱面",
+              "配-手工细面",
+              "配-手工扁面",
+              "配-豆丝",
+              "配-白米粥"
             ]
           },
           {
@@ -859,7 +580,7 @@ const MENU = [
               "堂食",
               "【打包】品牌餐盒",
               "【打包】干湿分离打包盒",
-              "其他需求请备注"
+              "【打包】码子方盒（不要主食选我）"
             ]
           }
         ],
@@ -912,18 +633,25 @@ const MENU = [
       },
       {
         "id": "p602",
-        "name": "牛肉类-盖码饭",
+        "name": "现炒码子-牛肉类",
         "price": 28.0,
         "desc": "",
         "tags": [],
-        "img": "https://s.koubei.com/m2AjnCcX586PTw656XFiHyf8hc7bmfQH.jpg",
+        "img": "https://s.koubei.com/jeyBXcbTNWPRHMEmCbs7aWmH4mtPnCPm.jpg",
         "opts": [
           {
             "g": "现炒码子主食",
             "req": true,
             "opts": [
               "不要主食",
-              "配-米饭"
+              "配-米饭",
+              "配-湖南宽粉",
+              "配-鲜圆粉",
+              "配-碱面",
+              "配-手工细面",
+              "配-手工扁面",
+              "配-豆丝",
+              "配-白米粥"
             ]
           },
           {
@@ -933,7 +661,7 @@ const MENU = [
               "堂食",
               "【打包】品牌餐盒",
               "【打包】干湿分离打包盒",
-              "其他需求请备注"
+              "【打包】码子方盒（不要主食选我）"
             ]
           }
         ],
@@ -970,18 +698,25 @@ const MENU = [
       },
       {
         "id": "p603",
-        "name": "鱼鲜禽蛋类-盖码饭",
+        "name": "现炒码子-鱼鲜禽蛋类",
         "price": 15.0,
         "desc": "",
         "tags": [],
-        "img": "https://s.koubei.com/ba7bSCeJGDhp4Esefh7KixiCftsyZWTy.jpg",
+        "img": "https://s.koubei.com/JXnWdTjbJra8XPZKkAE8meAbHYE45Bmc.jpg",
         "opts": [
           {
             "g": "现炒码子主食",
             "req": true,
             "opts": [
               "不要主食",
-              "配-米饭"
+              "配-米饭",
+              "配-湖南宽粉",
+              "配-鲜圆粉",
+              "配-碱面",
+              "配-手工细面",
+              "配-手工扁面",
+              "配-豆丝",
+              "配-白米粥"
             ]
           },
           {
@@ -991,7 +726,7 @@ const MENU = [
               "堂食",
               "【打包】品牌餐盒",
               "【打包】干湿分离打包盒",
-              "其他需求请备注"
+              "【打包】码子方盒（不要主食选我）"
             ]
           }
         ],
@@ -999,10 +734,6 @@ const MENU = [
           {
             "name": "爆炒财鱼片",
             "price": 28.0
-          },
-          {
-            "name": "爆炒鳝鱼丝",
-            "price": 48.0
           },
           {
             "name": "番茄炒蛋",
@@ -1015,13 +746,119 @@ const MENU = [
           {
             "name": "丝瓜炒蛋",
             "price": 18.0
+          }
+        ]
+      },
+      {
+        "id": "p604",
+        "name": "现炒码子-腊货类",
+        "price": 26.0,
+        "desc": "",
+        "tags": [],
+        "img": "https://s.koubei.com/etNN7tQn5pXffEbAaXG7jxRbX7FjTm6N.jpg",
+        "opts": [
+          {
+            "g": "现炒码子主食",
+            "req": true,
+            "opts": [
+              "不要主食",
+              "配-米饭",
+              "配-湖南宽粉",
+              "配-鲜圆粉",
+              "配-碱面",
+              "配-手工细面",
+              "配-手工扁面",
+              "配-豆丝",
+              "配-白米粥"
+            ]
           },
           {
-            "name": "青椒煎茄子",
-            "price": 19.0
+            "g": "温馨提示",
+            "req": true,
+            "opts": [
+              "堂食",
+              "【打包】品牌餐盒",
+              "【打包】干湿分离打包盒",
+              "【打包】码子方盒（不要主食选我）"
+            ]
+          }
+        ],
+        "specs": [
+          {
+            "name": "腊肉炒菜苔",
+            "price": 26.0
+          },
+          {
+            "name": "泥蒿炒腊肠",
+            "price": 26.0
+          },
+          {
+            "name": "儿菜炒腊肉",
+            "price": 26.0
+          }
+        ]
+      },
+      {
+        "id": "p605",
+        "name": "现炒码子-时蔬类",
+        "price": 12.0,
+        "desc": "",
+        "tags": [],
+        "img": "https://s.koubei.com/sw4eFHFWBwjeFKKmFhEmM5k2PXpkAwdT.jpg",
+        "opts": [
+          {
+            "g": "现炒码子主食",
+            "req": true,
+            "opts": [
+              "不要主食",
+              "配-米饭",
+              "配-湖南宽粉",
+              "配-鲜圆粉",
+              "配-碱面",
+              "配-手工细面",
+              "配-手工扁面",
+              "配-豆丝",
+              "配-白米粥"
+            ]
+          },
+          {
+            "g": "温馨提示",
+            "req": true,
+            "opts": [
+              "堂食",
+              "【打包】品牌餐盒",
+              "【打包】干湿分离打包盒",
+              "【打包】码子方盒（不要主食选我）"
+            ]
+          }
+        ],
+        "specs": [
+          {
+            "name": "爆炒阳雀湖甘蓝（农博会金奖）",
+            "price": 12.0
+          },
+          {
+            "name": "素炒小白菜",
+            "price": 12.0
+          },
+          {
+            "name": "清炒菜苔",
+            "price": 12.0
+          },
+          {
+            "name": "酸辣菜苔",
+            "price": 12.0
+          },
+          {
+            "name": "清炒泥蒿",
+            "price": 16.0
           },
           {
             "name": "肉沫茄子",
+            "price": 19.0
+          },
+          {
+            "name": "青椒煎茄子",
             "price": 19.0
           }
         ]
@@ -1030,206 +867,97 @@ const MENU = [
   },
   {
     "id": "cat7",
-    "name": "现炒码子粉",
+    "name": "时令鲜汤",
     "items": [
       {
         "id": "p701",
-        "name": "牛肉类-码子粉",
-        "price": 28.0,
+        "name": "时令鲜汤/标准份",
+        "price": 18.0,
         "desc": "",
         "tags": [],
-        "img": "https://s.koubei.com/NdSFkdXCYHKhZGycbwHKAx5EF4Yxbrns.jpg",
+        "img": "https://s.koubei.com/jHK6DrXeWbMxYaJM2sAe73bWNQkzRhx6.png",
         "opts": [
-          {
-            "g": "现炒码子主食",
-            "req": true,
-            "opts": [
-              "配-鲜圆粉",
-              "配-武汉卷边宽粉",
-              "配-手工细面",
-              "配-手工扁面",
-              "配-碱面",
-              "配-豆丝",
-              "配-湖南宽粉"
-            ]
-          },
           {
             "g": "温馨提示",
             "req": true,
             "opts": [
               "堂食",
               "【打包】品牌餐盒",
-              "【打包】码子粉干湿分离打包盒",
               "其他需求请备注"
             ]
           }
         ],
         "specs": [
           {
-            "name": "酸萝卜炒牛肉",
-            "price": 32.0
-          },
-          {
-            "name": "卤藕炒回锅牛肉",
-            "price": 32.0
-          },
-          {
-            "name": "爆炒筋头巴脑",
-            "price": 29.0
-          },
-          {
-            "name": "鲜牛肉炒樟树港辣椒",
-            "price": 32.0
-          },
-          {
-            "name": "回锅牛肉",
-            "price": 32.0
-          },
-          {
-            "name": "四季豆炒牛肚",
+            "name": "财鱼皮蛋豆腐汤",
             "price": 28.0
           },
           {
-            "name": "小炒黄牛肉",
-            "price": 35.0
+            "name": "番茄蛋汤",
+            "price": 18.0
+          },
+          {
+            "name": "番茄肉片蛋汤",
+            "price": 24.0
+          },
+          {
+            "name": "丝瓜蛋汤",
+            "price": 18.0
+          },
+          {
+            "name": "丝瓜肉片汤",
+            "price": 24.0
+          },
+          {
+            "name": "丝瓜牛肉汤",
+            "price": 32.0
+          },
+          {
+            "name": "排骨藕汤",
+            "price": 22.0
           }
         ]
       },
       {
         "id": "p702",
-        "name": "鱼鲜禽蛋类-码子粉",
-        "price": 15.0,
-        "desc": "",
-        "tags": [],
-        "img": "https://s.koubei.com/HjRkQJdBam2GXWnDSYwbaB4KhSMWEa6J.jpg",
+        "name": "排骨藕汤/单人份",
+        "price": 12.0,
+        "desc": "排骨软烂，莲藕软糯，汤鲜味浓",
+        "tags": [
+          "咸鲜",
+          "黑胡椒"
+        ],
+        "img": "https://s.koubei.com/zFMYpRFaPaYDThaKj4BT3fiKS4BzzPER.png",
         "opts": [
-          {
-            "g": "现炒码子主食",
-            "req": true,
-            "opts": [
-              "配-鲜圆粉",
-              "配-武汉卷边宽粉",
-              "配-手工细面",
-              "配-手工扁面",
-              "配-碱面",
-              "配-豆丝",
-              "配-湖南宽粉"
-            ]
-          },
           {
             "g": "温馨提示",
             "req": true,
             "opts": [
               "堂食",
-              "【打包】品牌餐盒",
-              "【打包】码子粉干湿分离打包盒",
-              "其他需求请备注"
+              "其他需求请备注",
+              "【打包】品牌餐盒（小）"
             ]
-          }
-        ],
-        "specs": [
-          {
-            "name": "爆炒财鱼片",
-            "price": 28.0
-          },
-          {
-            "name": "爆炒鳝鱼丝",
-            "price": 48.0
-          },
-          {
-            "name": "番茄炒蛋",
-            "price": 15.0
-          },
-          {
-            "name": "火爆鸡胗",
-            "price": 22.0
-          },
-          {
-            "name": "丝瓜炒蛋",
-            "price": 18.0
-          },
-          {
-            "name": "青椒煎茄子",
-            "price": 19.0
-          },
-          {
-            "name": "肉沫茄子",
-            "price": 19.0
           }
         ]
       },
       {
         "id": "p703",
-        "name": "猪肉类-码子粉",
-        "price": 19.0,
-        "desc": "",
-        "tags": [],
-        "img": "https://s.koubei.com/rDc3HZrbaKGNRGHTAsiJpJcTHNTHj5eT.jpg",
+        "name": "平菇肉片汤/单人份",
+        "price": 3.0,
+        "desc": "平菇鲜嫩、肉片滑嫩，汤清味鲜，暖胃爽口",
+        "tags": [
+          "不可续"
+        ],
+        "img": "https://s.koubei.com/7ZsF4EkJNjzMGxGY4wFenmtjspDdtPNS.jpg",
         "opts": [
-          {
-            "g": "现炒码子主食",
-            "req": true,
-            "opts": [
-              "配-鲜圆粉",
-              "配-武汉卷边宽粉",
-              "配-手工细面",
-              "配-手工扁面",
-              "配-碱面",
-              "配-豆丝",
-              "配-湖南宽粉"
-            ]
-          },
           {
             "g": "温馨提示",
             "req": true,
             "opts": [
               "堂食",
-              "【打包】品牌餐盒",
-              "【打包】码子粉干湿分离打包盒",
+              "【打包】品牌餐盒（小）",
               "其他需求请备注"
             ]
-          }
-        ],
-        "specs": [
-          {
-            "name": "香干回锅肉",
-            "price": 24.0
-          },
-          {
-            "name": "樟树港辣椒炒肉",
-            "price": 28.0
-          },
-          {
-            "name": "青椒肉丝",
-            "price": 19.0
-          },
-          {
-            "name": "洋葱肉丝",
-            "price": 19.0
-          },
-          {
-            "name": "榨菜肉丝",
-            "price": 19.0
-          },
-          {
-            "name": "鱼香肉丝",
-            "price": 24.0
-          },
-          {
-            "name": "爆炒猪肝",
-            "price": 19.0
-          },
-          {
-            "name": "回锅肉炒卤藕",
-            "price": 24.0
-          },
-          {
-            "name": "爆炒顺风",
-            "price": 24.0
-          },
-          {
-            "name": "农家一碗香",
-            "price": 22.0
           }
         ]
       }
@@ -1237,306 +965,15 @@ const MENU = [
   },
   {
     "id": "cat8",
-    "name": "家常炒菜",
-    "items": [
-      {
-        "id": "p801",
-        "name": "时蔬类-炒菜份量",
-        "price": 16.0,
-        "desc": "",
-        "tags": [],
-        "img": "https://s.koubei.com/BFiXHZtt6EGaZZhskHMAzF5dWDt3jNTa.png",
-        "opts": [
-          {
-            "g": "现炒码子主食",
-            "req": true,
-            "opts": [
-              "不含主食",
-              "配-米饭"
-            ]
-          },
-          {
-            "g": "温馨提示",
-            "req": true,
-            "opts": [
-              "堂食",
-              "【打包】品牌餐盒",
-              "其他需求请备注"
-            ]
-          }
-        ],
-        "specs": [
-          {
-            "name": "爆炒阳雀湖甘蓝（农博会金奖）",
-            "price": 18.0
-          },
-          {
-            "name": "素炒小白菜",
-            "price": 16.0
-          },
-          {
-            "name": "清炒菜苔",
-            "price": 18.0
-          },
-          {
-            "name": "酸辣菜苔",
-            "price": 18.0
-          },
-          {
-            "name": "清炒泥蒿",
-            "price": 28.0
-          }
-        ]
-      },
-      {
-        "id": "p802",
-        "name": "鱼鲜禽蛋类-炒菜",
-        "price": 22.0,
-        "desc": "",
-        "tags": [],
-        "img": "https://s.koubei.com/Aa285h785DPtdRPyRtkBkS53DD4jWpxC.jpg",
-        "opts": [
-          {
-            "g": "现炒码子主食",
-            "req": true,
-            "opts": [
-              "不含主食",
-              "配-米饭"
-            ]
-          },
-          {
-            "g": "温馨提示",
-            "req": true,
-            "opts": [
-              "堂食",
-              "【打包】品牌餐盒",
-              "其他需求请备注"
-            ]
-          }
-        ],
-        "specs": [
-          {
-            "name": "爆炒财鱼片",
-            "price": 58.0
-          },
-          {
-            "name": "爆炒鳝鱼丝",
-            "price": 88.0
-          },
-          {
-            "name": "番茄炒蛋",
-            "price": 22.0
-          },
-          {
-            "name": "火爆鸡胗",
-            "price": 32.0
-          },
-          {
-            "name": "丝瓜炒蛋",
-            "price": 24.0
-          },
-          {
-            "name": "青椒煎茄子",
-            "price": 28.0
-          },
-          {
-            "name": "肉沫茄子",
-            "price": 28.0
-          }
-        ]
-      },
-      {
-        "id": "p803",
-        "name": "牛肉类-炒菜",
-        "price": 38.0,
-        "desc": "",
-        "tags": [],
-        "img": "https://s.koubei.com/ffB88YA2cianiQjWpSeGZTWK4BAYNkjB.jpg",
-        "opts": [
-          {
-            "g": "现炒码子主食",
-            "req": true,
-            "opts": [
-              "不含主食",
-              "配-米饭"
-            ]
-          },
-          {
-            "g": "温馨提示",
-            "req": true,
-            "opts": [
-              "堂食",
-              "【打包】品牌餐盒",
-              "其他需求请备注"
-            ]
-          }
-        ],
-        "specs": [
-          {
-            "name": "酸萝卜炒牛肉",
-            "price": 48.0
-          },
-          {
-            "name": "卤藕炒回锅牛肉",
-            "price": 48.0
-          },
-          {
-            "name": "爆炒筋头巴脑",
-            "price": 38.0
-          },
-          {
-            "name": "鲜牛肉炒樟树港辣椒",
-            "price": 48.0
-          },
-          {
-            "name": "回锅牛肉",
-            "price": 48.0
-          },
-          {
-            "name": "四季豆炒牛肚",
-            "price": 48.0
-          },
-          {
-            "name": "小炒黄牛肉",
-            "price": 48.0
-          }
-        ]
-      },
-      {
-        "id": "p804",
-        "name": "猪肉类-炒菜",
-        "price": 28.0,
-        "desc": "",
-        "tags": [],
-        "img": "https://s.koubei.com/cwyWFjGxANerBthbBYP833Kjtp6jEd6j.jpg",
-        "opts": [
-          {
-            "g": "现炒码子主食",
-            "req": true,
-            "opts": [
-              "不含主食",
-              "配-米饭"
-            ]
-          },
-          {
-            "g": "温馨提示",
-            "req": true,
-            "opts": [
-              "堂食",
-              "【打包】品牌餐盒",
-              "其他需求请备注"
-            ]
-          }
-        ],
-        "specs": [
-          {
-            "name": "香干回锅肉",
-            "price": 32.0
-          },
-          {
-            "name": "樟树港辣椒炒肉",
-            "price": 38.0
-          },
-          {
-            "name": "青椒肉丝",
-            "price": 28.0
-          },
-          {
-            "name": "洋葱肉丝",
-            "price": 28.0
-          },
-          {
-            "name": "榨菜肉丝",
-            "price": 28.0
-          },
-          {
-            "name": "鱼香肉丝",
-            "price": 38.0
-          },
-          {
-            "name": "爆炒猪肝",
-            "price": 28.0
-          },
-          {
-            "name": "回锅肉炒卤藕",
-            "price": 32.0
-          },
-          {
-            "name": "爆炒顺风",
-            "price": 38.0
-          },
-          {
-            "name": "红烧蹄膀",
-            "price": 38.0
-          },
-          {
-            "name": "农家一碗香",
-            "price": 32.0
-          }
-        ]
-      },
-      {
-        "id": "p805",
-        "name": "时蔬类-盖码份量",
-        "price": 9.0,
-        "desc": "",
-        "tags": [],
-        "img": "https://s.koubei.com/hZdWJ3KczhWFs4EGHf5dBAEB78NxFTGs.jpg",
-        "opts": [
-          {
-            "g": "现炒码子主食",
-            "req": true,
-            "opts": [
-              "不含主食",
-              "配-米饭"
-            ]
-          },
-          {
-            "g": "温馨提示",
-            "req": true,
-            "opts": [
-              "堂食",
-              "【打包】品牌餐盒",
-              "其他需求请备注"
-            ]
-          }
-        ],
-        "specs": [
-          {
-            "name": "爆炒阳雀湖甘蓝（农博会金奖）",
-            "price": 12.0
-          },
-          {
-            "name": "素炒小白菜",
-            "price": 9.0
-          },
-          {
-            "name": "清炒菜苔",
-            "price": 12.0
-          },
-          {
-            "name": "酸辣菜苔",
-            "price": 12.0
-          },
-          {
-            "name": "清炒泥蒿",
-            "price": 16.0
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "id": "cat9",
     "name": "鲜货炭火烧烤",
     "items": [
       {
-        "id": "p901",
+        "id": "p801",
         "name": "原味猪肉串",
         "price": 3.0,
-        "desc": "鲜肉现穿，清淡原味，肉汁丰富。",
+        "desc": "鲜肉现穿，清淡原味，肉汁丰富",
         "tags": [],
-        "img": "https://s.koubei.com/NDMbdWrxx5eStZp3dd86z7Tjf8je3SY6.jpg",
+        "img": "https://s.koubei.com/MxGXwezReC3DBd5iBDQbG8Ecd78pwjkx.png",
         "opts": [
           {
             "g": "辣度",
@@ -1561,12 +998,12 @@ const MENU = [
         "unit": "串"
       },
       {
-        "id": "p902",
+        "id": "p802",
         "name": "安格斯牛肋条",
         "price": 5.0,
         "desc": "鲜牛肉肉质细嫩带微脆筋，烤后多汁，孜然肉香浓郁",
         "tags": [],
-        "img": "https://s.koubei.com/isa2xnxRScA5Qjse67D66jWABpbBXXbK.jpg",
+        "img": "https://s.koubei.com/FXSdHTrrPWNGTbRK7CrkmPZSRaStChHf.png",
         "opts": [
           {
             "g": "辣度",
@@ -1591,12 +1028,12 @@ const MENU = [
         "unit": "串"
       },
       {
-        "id": "p903",
+        "id": "p803",
         "name": "秘制羊肉串",
         "price": 5.0,
-        "desc": "精选羊排肉，肥瘦相间，焦嫩多汁。",
+        "desc": "精选羊排肉，肥瘦相间，焦嫩多汁",
         "tags": [],
-        "img": "https://s.koubei.com/JRKkrwf5EFJEctenXffh4Qw8W4We2Cmk.jpg",
+        "img": "https://s.koubei.com/nQJNQfCkjEFGwDDfcfm2iR7NZrnX7YBY.png",
         "opts": [
           {
             "g": "辣度",
@@ -1621,12 +1058,12 @@ const MENU = [
         "unit": "串"
       },
       {
-        "id": "p904",
+        "id": "p804",
         "name": "猪脆骨",
         "price": 3.0,
         "desc": "脆嫩有嚼劲，烧烤风味十足，默认微辣",
         "tags": [],
-        "img": "https://s.koubei.com/yFYCKtfkxJFiSeZJkDfzaAGWP7ZTGcAi.jpg",
+        "img": "https://s.koubei.com/W5wfFHbE8tAXnWdejF4QejNnWnRc84AS.png",
         "opts": [
           {
             "g": "辣度",
@@ -1651,7 +1088,7 @@ const MENU = [
         "unit": "串"
       },
       {
-        "id": "p905",
+        "id": "p805",
         "name": "王中王火腿肠",
         "price": 5.0,
         "desc": "外焦里嫩，经典烧烤风味，默认微辣",
@@ -1681,41 +1118,12 @@ const MENU = [
         "unit": "串"
       },
       {
-        "id": "p906",
-        "name": "烤凤爪",
-        "price": 12.0,
-        "desc": "先卤后烤，软糯Q弹",
-        "tags": [],
-        "img": "https://s.koubei.com/WcyseBzfztAYMM625tkzYNyTAk2DzDCw.jpg",
-        "opts": [
-          {
-            "g": "辣度",
-            "req": true,
-            "opts": [
-              "微辣",
-              "中辣",
-              "特辣",
-              "不要辣"
-            ]
-          },
-          {
-            "g": "小吃做法",
-            "req": false,
-            "opts": [
-              "打包带走",
-              "不要葱花"
-            ]
-          }
-        ],
-        "unit": "串"
-      },
-      {
-        "id": "p907",
+        "id": "p806",
         "name": "西葫芦",
         "price": 4.0,
         "desc": "烤后清甜，软嫩多汁，清爽解腻",
         "tags": [],
-        "img": "https://s.koubei.com/Xa7EJmiyTkmniWEaWKwnJhaA3Wr23trn.jpg",
+        "img": "https://s.koubei.com/RG8Xkp5ynEKn6mWEcCmCyhEBr6XjzS6T.png",
         "opts": [
           {
             "g": "辣度",
@@ -1740,42 +1148,12 @@ const MENU = [
         "unit": "串"
       },
       {
-        "id": "p908",
-        "name": "烤鸡胗",
-        "price": 3.0,
-        "desc": "炭火现烤鸡胗，外皮微焦内里脆弹，满满粗孜然香，越嚼越上头。",
-        "tags": [],
-        "img": "https://s.koubei.com/brXKRs4HAXwyipBkBbN6G6dX5H5nW8Ey.jpg",
-        "opts": [
-          {
-            "g": "辣度",
-            "req": true,
-            "opts": [
-              "微辣",
-              "中辣",
-              "特辣",
-              "不要辣"
-            ]
-          },
-          {
-            "g": "小吃做法",
-            "req": false,
-            "opts": [
-              "打包带走",
-              "不要葱花"
-            ]
-          }
-        ],
-        "minQty": 3,
-        "unit": "串"
-      },
-      {
-        "id": "p909",
+        "id": "p807",
         "name": "糯筋子",
         "price": 3.0,
         "desc": "猪肉鲜香嫩口，现点现烤，默认微辣",
         "tags": [],
-        "img": "https://s.koubei.com/ZnW6eiC4Y4dhiaKYhMnr8AYh43xm6rwM.jpg",
+        "img": "https://s.koubei.com/aiK2yErJNHewmhTdaXDGitiGspBTtSbY.png",
         "opts": [
           {
             "g": "辣度",
@@ -1800,7 +1178,7 @@ const MENU = [
         "unit": "串"
       },
       {
-        "id": "p910",
+        "id": "p808",
         "name": "香蕉吐司",
         "price": 8.0,
         "desc": "外酥内软，老少皆宜，微甜",
@@ -1822,486 +1200,62 @@ const MENU = [
     ]
   },
   {
-    "id": "cat10",
-    "name": "手工鲜制饮品",
+    "id": "cat9",
+    "name": "凉菜卤菜",
     "items": [
       {
-        "id": "p1001",
-        "name": "绿豆汤",
-        "price": 5.0,
-        "desc": "清凉解暑，甜度适中",
-        "tags": [],
-        "img": "https://s.koubei.com/pHFiEzctsS5JkhH4mYfQQbdjwnp6d3nH.jpg"
-      },
-      {
-        "id": "p1002",
-        "name": "芒果珍珠豆花",
+        "id": "p901",
+        "name": "凉菜卤菜",
         "price": 8.0,
-        "desc": "豆花嫩滑、芒果香甜、珍珠Q弹，果香与焦糖交织，层次丰富。",
-        "tags": [],
-        "img": "https://s.koubei.com/JRTWPBMi2iFASb5kxA7SDtD45nWyMQeM.jpg"
-      },
-      {
-        "id": "p1003",
-        "name": "木薯糖水",
-        "price": 6.0,
-        "desc": "木薯软糯，糖水温润",
-        "tags": [],
-        "img": "https://s.koubei.com/GQ4N2PZpdRdQYt4DBGPD2B2mNws3a3eh.jpg"
-      },
-      {
-        "id": "p1004",
-        "name": "桂花蜜豆花",
-        "price": 6.0,
-        "desc": "豆花滑嫩，桂花蜜清甜",
-        "tags": [],
-        "img": "https://s.koubei.com/5mZAe7bxNmWkzNp8FCp27JM432HTfw4y.jpg"
-      },
-      {
-        "id": "p1005",
-        "name": "桂花米酒汤圆",
-        "price": 6.0,
-        "desc": "酒酿鲜醇，圆子软糯，桂香淡淡的，甜而不齁。",
-        "tags": [],
-        "img": "https://s.koubei.com/ErBKwBztmEtnFa4dDxBjtCfKh55K5zKC.jpg"
-      },
-      {
-        "id": "p1006",
-        "name": "桂圆莲子百合汤",
-        "price": 12.0,
-        "desc": "桂圆清甜、莲子粉糯、百合软润，慢炖成清亮甜汤，温润顺口。",
-        "tags": [],
-        "img": "https://s.koubei.com/yY384acAhzARCateNTncPK473AYhR8Dx.jpg"
-      },
-      {
-        "id": "p1007",
-        "name": "红枣姜汁汤圆",
-        "price": 6.0,
-        "desc": "暖姜微辛，红糖温润，一口暖到心底。",
-        "tags": [],
-        "img": "https://s.koubei.com/BzGd7y7wbRZ2HsR2zydKTGnMEfENn8Bc.jpg"
-      }
-    ]
-  },
-  {
-    "id": "cat11",
-    "name": "湖南特色炖锅",
-    "items": [
-      {
-        "id": "p1101",
-        "name": "特色牛杂炖粉",
-        "price": 68.0,
-        "desc": "新鲜牛肉、牛肚、牛筋、牛肠、牛黄喉配秘制锅底，细火慢炖，辣滚香鲜，汤醇味厚；汤汁通过高温融入米粉，入口软烂适中，咸淡适宜。",
-        "tags": [],
-        "img": "https://s.koubei.com/EcWt3SsT6NzeZ3y2kbm2HSbM5XR6pDcm.png",
-        "opts": [
-          {
-            "g": "辣度",
-            "req": true,
-            "opts": [
-              "微辣",
-              "中辣",
-              "不要辣"
-            ]
-          },
-          {
-            "g": "粉面主食",
-            "req": true,
-            "opts": [
-              "鲜圆粉",
-              "武汉卷边宽粉",
-              "湖南宽粉"
-            ]
-          },
-          {
-            "g": "炖锅加码",
-            "req": false,
-            "opts": [
-              "加码-小份牛杂",
-              "加码-中份牛杂",
-              "加码-大份牛杂"
-            ]
-          }
-        ],
-        "specs": [
-          {
-            "name": "小锅",
-            "price": 68.0
-          },
-          {
-            "name": "中锅",
-            "price": 98.0
-          },
-          {
-            "name": "大锅",
-            "price": 128.0
-          }
-        ]
-      },
-      {
-        "id": "p1102",
-        "name": "光头粉（只能搭配炖锅下单）",
-        "price": 5.0,
         "desc": "",
         "tags": [],
-        "img": "https://s.koubei.com/EFJcCpm3bc7ZCb7RKXFZPx37FfXaKbBD.jpg",
-        "opts": [
-          {
-            "g": "粉面主食",
-            "req": true,
-            "opts": [
-              "鲜圆粉",
-              "武汉卷边宽粉",
-              "湖南宽粉"
-            ]
-          }
-        ]
-      },
-      {
-        "id": "p1103",
-        "name": "时蔬拼盘（配炖锅下单）",
-        "price": 18.0,
-        "desc": "",
-        "tags": [],
-        "img": "https://s.koubei.com/6RHfYsZYiz4MhXG7Yp8YBtrA5fwQPSFd.jpg"
-      }
-    ]
-  },
-  {
-    "id": "cat12",
-    "name": "时令鲜汤",
-    "items": [
-      {
-        "id": "p1201",
-        "name": "财鱼皮蛋豆腐汤",
-        "price": 28.0,
-        "desc": "财鱼鲜嫩，皮蛋提香，汤清味鲜",
-        "tags": [
-          "咸鲜"
-        ],
-        "img": "https://s.koubei.com/Hn7WEsZ34xmAb74GwKnhQy3sjaExjcaC.jpg",
+        "img": "https://s.koubei.com/YYDim8DS8xJdRF8n5tn4tweWYefcGb7R.png",
         "opts": [
           {
             "g": "温馨提示",
             "req": true,
             "opts": [
               "堂食",
-              "【打包】品牌餐盒",
-              "其他需求请备注"
-            ]
-          }
-        ]
-      },
-      {
-        "id": "p1202",
-        "name": "番茄蛋汤",
-        "price": 18.0,
-        "desc": "酸甜开胃，经典家常汤品",
-        "tags": [
-          "咸鲜",
-          "微酸"
-        ],
-        "img": "https://s.koubei.com/mbrH8EpYSedY2dXHDEctKs4347dEy5jT.jpg",
-        "opts": [
-          {
-            "g": "温馨提示",
-            "req": true,
-            "opts": [
-              "堂食",
-              "【打包】品牌餐盒",
-              "其他需求请备注"
-            ]
-          }
-        ]
-      },
-      {
-        "id": "p1203",
-        "name": "番茄肉片蛋汤",
-        "price": 24.0,
-        "desc": "番茄酸甜，肉片蛋花鲜嫩",
-        "tags": [
-          "咸鲜",
-          "微酸"
-        ],
-        "img": "https://s.koubei.com/PfjpkBXF7rXMaR4XbSajbiKmWAcm8f7m.jpg",
-        "opts": [
-          {
-            "g": "温馨提示",
-            "req": true,
-            "opts": [
-              "堂食",
-              "【打包】品牌餐盒",
-              "其他需求请备注"
-            ]
-          }
-        ]
-      },
-      {
-        "id": "p1204",
-        "name": "排骨藕汤/单人份",
-        "price": 12.0,
-        "desc": "排骨软烂，莲藕软糯，汤鲜味浓",
-        "tags": [
-          "咸鲜",
-          "黑胡椒"
-        ],
-        "img": "https://s.koubei.com/tbX4QsBpkNMwniPMhJHJRSJPSaNpktn4.jpg",
-        "opts": [
-          {
-            "g": "温馨提示",
-            "req": true,
-            "opts": [
-              "堂食",
-              "其他需求请备注",
-              "【打包】品牌餐盒（小）"
-            ]
-          }
-        ]
-      },
-      {
-        "id": "p1205",
-        "name": "标准份-排骨藕汤",
-        "price": 22.0,
-        "desc": "适合1~2人分享，汤鲜味浓，滋补暖身",
-        "tags": [
-          "咸鲜",
-          "黑胡椒"
-        ],
-        "img": "https://s.koubei.com/TieHtJRn8NBSRbdBixbzGwDmEAsFAEjN.jpg",
-        "opts": [
-          {
-            "g": "现炒码子主食",
-            "req": true,
-            "opts": [
-              "不要主食",
-              "配-米饭",
-              "配-鲜圆粉",
-              "配-武汉卷边宽粉",
-              "配-湖南宽粉",
-              "配-手工细面",
-              "配-手工扁面",
-              "配-碱面",
-              "配-豆丝"
-            ]
-          },
-          {
-            "g": "温馨提示",
-            "req": true,
-            "opts": [
-              "堂食",
-              "【打包】品牌餐盒",
-              "其他需求请备注"
-            ]
-          }
-        ]
-      },
-      {
-        "id": "p1206",
-        "name": "丝瓜汤系列",
-        "price": 18.0,
-        "desc": "丝瓜清甜软嫩，牛肉滑嫩鲜香，汤清味鲜，清爽不腻。",
-        "tags": [
-          "咸鲜"
-        ],
-        "img": "https://s.koubei.com/SGTYaBmtSbWh3bRRbFdDBMsXMnjZbnEb.jpg",
-        "opts": [
-          {
-            "g": "温馨提示",
-            "req": true,
-            "opts": [
-              "堂食",
-              "【打包】品牌餐盒",
+              "【打包】码子方盒",
               "其他需求请备注"
             ]
           }
         ],
         "specs": [
           {
-            "name": "丝瓜牛肉",
-            "price": 32.0
-          },
-          {
-            "name": "丝瓜鳝鱼",
-            "price": 68.0
-          },
-          {
-            "name": "丝瓜肉片蛋汤",
+            "name": "卤牛肉",
             "price": 24.0
           },
           {
-            "name": "丝瓜蛋汤",
+            "name": "卤顺风",
             "price": 18.0
-          }
-        ]
-      },
-      {
-        "id": "p1207",
-        "name": "平菇肉片汤",
-        "price": 3.0,
-        "desc": "平菇鲜嫩、肉片滑嫩，汤清味鲜，暖胃爽口。",
-        "tags": [
-          "不可续"
-        ],
-        "img": "https://s.koubei.com/7ZsF4EkJNjzMGxGY4wFenmtjspDdtPNS.jpg",
-        "opts": [
+          },
           {
-            "g": "温馨提示",
-            "req": true,
-            "opts": [
-              "堂食",
-              "【打包】品牌餐盒",
-              "其他需求请备注"
-            ]
+            "name": "皮蛋拌豆腐",
+            "price": 12.0
+          },
+          {
+            "name": "凉拌黄瓜",
+            "price": 8.0
+          },
+          {
+            "name": "卤藕",
+            "price": 12.0
+          },
+          {
+            "name": "卤拼盘",
+            "price": 28.0
           }
         ]
       }
     ]
   },
   {
-    "id": "cat13",
-    "name": "卤菜凉菜",
+    "id": "cat10",
+    "name": "炒粉、炒面、炒饭、炒豆丝",
     "items": [
       {
-        "id": "p1301",
-        "name": "凉拌卤牛肉",
-        "price": 24.0,
-        "desc": "卤牛肉醇香，凉拌鲜辣爽口",
-        "tags": [],
-        "img": "https://s.koubei.com/EPrbtHXfNteENMS2DNib6jGcdi5eZGRz.jpg",
-        "opts": [
-          {
-            "g": "温馨提示",
-            "req": true,
-            "opts": [
-              "堂食",
-              "【打包】码子方盒",
-              "其他需求请备注"
-            ]
-          }
-        ]
-      },
-      {
-        "id": "p1302",
-        "name": "凉拌卤顺风",
-        "price": 18.0,
-        "desc": "卤猪耳脆嫩，凉拌香辣爽口",
-        "tags": [],
-        "img": "https://s.koubei.com/ayzFbT8aBiDwRh3FErDhxcF7dDBJWQ8z.jpg",
-        "opts": [
-          {
-            "g": "温馨提示",
-            "req": true,
-            "opts": [
-              "堂食",
-              "【打包】码子方盒",
-              "其他需求请备注"
-            ]
-          }
-        ]
-      },
-      {
-        "id": "p1303",
-        "name": "皮蛋拌豆腐",
-        "price": 12.0,
-        "desc": "豆腐滑嫩，皮蛋鲜香开胃",
-        "tags": [],
-        "img": "https://s.koubei.com/GmBE82zW3tyw5B2RabSdDTGQPj4BchNd.jpg",
-        "opts": [
-          {
-            "g": "温馨提示",
-            "req": true,
-            "opts": [
-              "堂食",
-              "【打包】码子方盒",
-              "其他需求请备注"
-            ]
-          }
-        ]
-      },
-      {
-        "id": "p1304",
-        "name": "凉拌黄瓜",
-        "price": 8.0,
-        "desc": "黄瓜爽脆，蒜香酸辣开胃",
-        "tags": [],
-        "img": "https://s.koubei.com/7D4ZJaTyB2AT26Mjwdc3eJWbDCrK84fe.jpg",
-        "opts": [
-          {
-            "g": "温馨提示",
-            "req": true,
-            "opts": [
-              "堂食",
-              "【打包】码子方盒",
-              "其他需求请备注"
-            ]
-          }
-        ]
-      },
-      {
-        "id": "p1305",
-        "name": "麻辣蛤蜊",
-        "price": 12.0,
-        "desc": "蛤蜊鲜嫩，鲜甜入味",
-        "tags": [],
-        "img": "https://s.koubei.com/Ww5diGxkAR7ncPDZyjzDWasmNtimyGtk.jpg",
-        "opts": [
-          {
-            "g": "温馨提示",
-            "req": true,
-            "opts": [
-              "堂食",
-              "【打包】码子方盒",
-              "其他需求请备注"
-            ]
-          }
-        ]
-      },
-      {
-        "id": "p1306",
-        "name": "凉拌卤藕",
-        "price": 12.0,
-        "desc": "卤藕粉糯脆爽，凉拌鲜香",
-        "tags": [],
-        "img": "https://s.koubei.com/nf5sJzpC5PYJaiwch4FQDGWe5ZemjMTa.jpg",
-        "opts": [
-          {
-            "g": "温馨提示",
-            "req": true,
-            "opts": [
-              "堂食",
-              "【打包】码子方盒",
-              "其他需求请备注"
-            ]
-          }
-        ]
-      },
-      {
-        "id": "p1307",
-        "name": "凉拌卤拼盘",
-        "price": 28.0,
-        "desc": "多款卤味拼盘，咸香丰富",
-        "tags": [],
-        "img": "https://s.koubei.com/kfxZApYbfbD57hkE625d8pGAcfEczSdp.jpg",
-        "opts": [
-          {
-            "g": "温馨提示",
-            "req": true,
-            "opts": [
-              "堂食",
-              "【打包】码子方盒",
-              "其他需求请备注"
-            ]
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "id": "cat14",
-    "name": "炒粉炒面炒饭炒豆丝",
-    "items": [
-      {
-        "id": "p1401",
+        "id": "p1001",
         "name": "炒粉面饭类",
         "price": 18.0,
         "desc": "",
@@ -2314,11 +1268,11 @@ const MENU = [
             "g": "粉面主食",
             "req": true,
             "opts": [
-              "武汉卷边宽粉",
+              "湖南宽粉",
               "碱面",
+              "豆丝",
               "粉面混炒",
-              "炒饭",
-              "豆丝"
+              "炒饭"
             ]
           },
           {
@@ -2372,11 +1326,93 @@ const MENU = [
     ]
   },
   {
-    "id": "cat15",
+    "id": "cat11",
+    "name": "湖南特色炖锅",
+    "items": [
+      {
+        "id": "p1101",
+        "name": "特色牛杂炖粉",
+        "price": 68.0,
+        "desc": "新鲜牛肉、牛肚、牛筋、牛肠、牛黄喉配秘制锅底，细火慢炖，辣滚香鲜，汤醇味厚；汤汁通过高温融入米粉，入口软烂适中，咸淡适宜",
+        "tags": [],
+        "img": "https://s.koubei.com/EcWt3SsT6NzeZ3y2kbm2HSbM5XR6pDcm.png",
+        "opts": [
+          {
+            "g": "辣度",
+            "req": true,
+            "opts": [
+              "微辣",
+              "中辣",
+              "不要辣"
+            ]
+          },
+          {
+            "g": "粉面主食",
+            "req": true,
+            "opts": [
+              "鲜圆粉",
+              "湖南宽粉"
+            ]
+          },
+          {
+            "g": "炖锅加码",
+            "req": false,
+            "opts": [
+              "加码-小份牛杂",
+              "加码-中份牛杂",
+              "加码-大份牛杂"
+            ]
+          }
+        ],
+        "specs": [
+          {
+            "name": "小锅",
+            "price": 68.0
+          },
+          {
+            "name": "中锅",
+            "price": 98.0
+          },
+          {
+            "name": "大锅",
+            "price": 128.0
+          }
+        ]
+      },
+      {
+        "id": "p1102",
+        "name": "光头粉（只能搭配炖锅下单）",
+        "price": 5.0,
+        "desc": "",
+        "tags": [],
+        "img": "https://s.koubei.com/EFJcCpm3bc7ZCb7RKXFZPx37FfXaKbBD.jpg",
+        "opts": [
+          {
+            "g": "粉面主食",
+            "req": true,
+            "opts": [
+              "鲜圆粉",
+              "湖南宽粉"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p1103",
+        "name": "时蔬拼盘（配炖锅下单）",
+        "price": 18.0,
+        "desc": "",
+        "tags": [],
+        "img": "https://s.koubei.com/6RHfYsZYiz4MhXG7Yp8YBtrA5fwQPSFd.jpg"
+      }
+    ]
+  },
+  {
+    "id": "cat12",
     "name": "主食",
     "items": [
       {
-        "id": "p1501",
+        "id": "p1201",
         "name": "五常大米饭",
         "price": 3.0,
         "desc": "五常大米蒸制，米香软糯",
@@ -2386,11 +1422,11 @@ const MENU = [
     ]
   },
   {
-    "id": "cat16",
+    "id": "cat13",
     "name": "酒水饮料",
     "items": [
       {
-        "id": "p1601",
+        "id": "p1301",
         "name": "百岁山",
         "price": 3.0,
         "desc": "",
@@ -2408,8 +1444,8 @@ const MENU = [
         ]
       },
       {
-        "id": "p1602",
-        "name": "百事可乐",
+        "id": "p1302",
+        "name": "罐装饮料",
         "price": 3.0,
         "desc": "",
         "tags": [],
@@ -2423,48 +1459,30 @@ const MENU = [
               "冰"
             ]
           }
-        ]
-      },
-      {
-        "id": "p1603",
-        "name": "雪碧",
-        "price": 3.0,
-        "desc": "",
-        "tags": [],
-        "img": "https://s.koubei.com/487ZpdBtAK3waMksE46fG6sCetRnzMMm.jpg",
-        "opts": [
+        ],
+        "specs": [
           {
-            "g": "温度",
-            "req": false,
-            "opts": [
-              "常温",
-              "冰"
-            ]
+            "name": "可乐",
+            "price": 3.0
+          },
+          {
+            "name": "雪碧",
+            "price": 3.0
+          },
+          {
+            "name": "芬达",
+            "price": 3.0
+          },
+          {
+            "name": "椰树牌椰汁",
+            "price": 6.0
           }
         ]
       },
       {
-        "id": "p1604",
-        "name": "芬达",
+        "id": "p1303",
+        "name": "奶制饮品",
         "price": 3.0,
-        "desc": "",
-        "tags": [],
-        "img": "https://s.koubei.com/AcwYZ768AkPWsJydWYt3QWi4h8HREAjM.jpg",
-        "opts": [
-          {
-            "g": "温度",
-            "req": false,
-            "opts": [
-              "常温",
-              "冰"
-            ]
-          }
-        ]
-      },
-      {
-        "id": "p1605",
-        "name": "维他奶",
-        "price": 4.0,
         "desc": "",
         "tags": [],
         "img": "https://s.koubei.com/zMWJa2EEFfSPK4QaYrhbsGyQdTasr5jf.jpg",
@@ -2474,86 +1492,37 @@ const MENU = [
             "req": false,
             "opts": [
               "常温",
-              "冰"
+              "冰",
+              "温热"
             ]
           }
-        ]
-      },
-      {
-        "id": "p1606",
-        "name": "娃哈哈（小）",
-        "price": 3.0,
-        "desc": "",
-        "tags": [],
-        "img": "https://s.koubei.com/7adjwFJmtPtkGHfy23QJTnK8cRXh2EZz.jpg",
-        "opts": [
+        ],
+        "specs": [
           {
-            "g": "温度",
-            "req": false,
-            "opts": [
-              "常温",
-              "冰"
-            ]
-          }
-        ]
-      },
-      {
-        "id": "p1607",
-        "name": "娃哈哈（大）",
-        "price": 7.0,
-        "desc": "",
-        "tags": [],
-        "img": "https://s.koubei.com/f6krPxYTzd5a8ATCJFmcRWKsbB8tMFpw.jpg",
-        "opts": [
+            "name": "维他奶",
+            "price": 4.0
+          },
           {
-            "g": "温度",
-            "req": false,
-            "opts": [
-              "常温",
-              "冰"
-            ]
-          }
-        ]
-      },
-      {
-        "id": "p1608",
-        "name": "椰树椰汁（245ml）",
-        "price": 6.0,
-        "desc": "",
-        "tags": [],
-        "img": "https://s.koubei.com/5FXM2TefwMCpa4A2Ge5rTX34RMQHw3S6.jpg",
-        "opts": [
+            "name": "娃哈哈（小）",
+            "price": 3.0
+          },
           {
-            "g": "温度",
-            "req": false,
-            "opts": [
-              "常温",
-              "冰"
-            ]
-          }
-        ]
-      },
-      {
-        "id": "p1609",
-        "name": "（橙诺）大窑",
-        "price": 6.0,
-        "desc": "",
-        "tags": [],
-        "img": "https://s.koubei.com/ptJMYFBDQyDFaRxCmBtCFBW4sA2p2e7X.jpg",
-        "opts": [
+            "name": "娃哈哈（大）",
+            "price": 7.0
+          },
           {
-            "g": "温度",
-            "req": false,
-            "opts": [
-              "常温",
-              "冰"
-            ]
+            "name": "维维豆奶（原味）",
+            "price": 5.0
+          },
+          {
+            "name": "维维豆奶（绿豆味）",
+            "price": 5.0
           }
         ]
       },
       {
-        "id": "p1610",
-        "name": "（荔爱）大窑",
+        "id": "p1304",
+        "name": "大窑汽水",
         "price": 6.0,
         "desc": "",
         "tags": [],
@@ -2567,185 +1536,19 @@ const MENU = [
               "冰"
             ]
           }
-        ]
-      },
-      {
-        "id": "p1611",
-        "name": "（嘉宾）大窑",
-        "price": 6.0,
-        "desc": "",
-        "tags": [],
-        "img": "https://s.koubei.com/SjaB32RJT7bRYk4jFJfAMQF8emWXJA8w.jpg",
-        "opts": [
+        ],
+        "specs": [
           {
-            "g": "温度",
-            "req": false,
-            "opts": [
-              "常温",
-              "冰"
-            ]
-          }
-        ]
-      },
-      {
-        "id": "p1612",
-        "name": "大可乐",
-        "price": 12.0,
-        "desc": "",
-        "tags": [],
-        "img": "https://s.koubei.com/wmMi2pzzZN4ZG62Fmdh2ixFnsGfKAdYz.jpg",
-        "opts": [
+            "name": "大窑荔爱",
+            "price": 6.0
+          },
           {
-            "g": "温度",
-            "req": false,
-            "opts": [
-              "常温",
-              "冰"
-            ]
-          }
-        ]
-      },
-      {
-        "id": "p1613",
-        "name": "大雪碧",
-        "price": 12.0,
-        "desc": "",
-        "tags": [],
-        "img": "https://s.koubei.com/jyjYeE7H4hNxT7HJxcrT82QZdfJTaQFC.jpeg",
-        "opts": [
+            "name": "大窑橙诺",
+            "price": 6.0
+          },
           {
-            "g": "温度",
-            "req": false,
-            "opts": [
-              "常温",
-              "冰"
-            ]
-          }
-        ]
-      },
-      {
-        "id": "p1614",
-        "name": "大椰汁",
-        "price": 25.0,
-        "desc": "",
-        "tags": [],
-        "img": "https://s.koubei.com/crYRjmdAwAfNNSxakTDAzeJ52DKS3izE.jpg",
-        "opts": [
-          {
-            "g": "温度",
-            "req": false,
-            "opts": [
-              "常温",
-              "冰"
-            ]
-          }
-        ]
-      },
-      {
-        "id": "p1615",
-        "name": "瓶装-雪花勇闯天涯",
-        "price": 7.0,
-        "desc": "",
-        "tags": [],
-        "img": "https://s.koubei.com/Y7am2BmHe2e6QnWRsR4hTHwkDnM4MXZr.jpg",
-        "opts": [
-          {
-            "g": "温度",
-            "req": false,
-            "opts": [
-              "常温",
-              "冰"
-            ]
-          }
-        ]
-      },
-      {
-        "id": "p1616",
-        "name": "草本毛铺",
-        "price": 20.0,
-        "desc": "",
-        "tags": [],
-        "img": "https://s.koubei.com/AHFnzpi6iABQRpZddZ457D2Jj5mcN577.jpg",
-        "opts": [
-          {
-            "g": "温度",
-            "req": false,
-            "opts": [
-              "常温",
-              "冰"
-            ]
-          }
-        ]
-      },
-      {
-        "id": "p1617",
-        "name": "瓶装-雪花纯生",
-        "price": 10.0,
-        "desc": "",
-        "tags": [],
-        "img": "https://s.koubei.com/8RHBy86ncbRpsEjdsPr4hS6nrhwZaAey.jpg",
-        "opts": [
-          {
-            "g": "温度",
-            "req": false,
-            "opts": [
-              "常温",
-              "冰"
-            ]
-          }
-        ]
-      },
-      {
-        "id": "p1618",
-        "name": "小劲酒",
-        "price": 18.0,
-        "desc": "",
-        "tags": [],
-        "img": "https://s.koubei.com/2WefBbXW6fF5jixPnRXm7BixzXEXKSdP.jpg",
-        "opts": [
-          {
-            "g": "温度",
-            "req": false,
-            "opts": [
-              "常温",
-              "冰"
-            ]
-          }
-        ]
-      },
-      {
-        "id": "p1619",
-        "name": "燕京U8啤酒",
-        "price": 8.0,
-        "desc": "",
-        "tags": [],
-        "img": "https://s.koubei.com/rDzAyEhnbypcJaGG4eFJQ3YY4Py7sjm2.jpg",
-        "opts": [
-          {
-            "g": "温度",
-            "req": false,
-            "opts": [
-              "常温",
-              "冰"
-            ]
-          }
-        ]
-      },
-      {
-        "id": "p1620",
-        "name": "百威纯生啤酒",
-        "price": 10.0,
-        "desc": "",
-        "tags": [],
-        "img": "https://s.koubei.com/tnrF8jChy5D3ib5QKJMaknd7WZS7P8b2.jpg",
-        "opts": [
-          {
-            "g": "温度",
-            "req": false,
-            "opts": [
-              "常温",
-              "冰"
-            ]
+            "name": "大窑凤梨",
+            "price": 6.0
           }
         ]
       }
